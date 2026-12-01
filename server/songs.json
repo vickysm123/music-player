@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "title": "Morning Breeze",
+    "artist": "Artist One",
+    "file": "song1.mp3",
+    "cover": "song1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "City Lights",
+    "artist": "Artist Two",
+    "file": "song2.mp3",
+    "cover": "song2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Ocean Waves",
+    "artist": "Artist Three",
+    "file": "song3.mp3",
+    "cover": "song3.jpg"
+  },
+   {
+    "id": 4,
+    "title": "Sri Venkatesa Suprabhatham-VmusiQ.Com",
+    "artist": "M.S.Subbulakshmi",
+    "file": "song4.mp3",
+    "cover": "song4.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Yavanakathayil",
+    "artist": "K.J. Yesudas, K. S. Chithra",
+    "file": "song5.mp3",
+    "cover": "song5.jpg"
+  },
+    {
+    "id": 6,
+    "title": "Valayapatti",
+    "artist": "Naresh Iyer, Swapna Madhuri, Ujjiyani",
+    "file": "song6.mp3",
+    "cover": "song6.jpg"
+  }
+    
+]

@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+:root {
+  --bg: #0f1115;
+  --card: #1a1d24;
+  --text: #f2f2f2;
+  --muted: #9aa0aa;
+  --accent: #1db9a0;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Poppins', sans-serif;
+}
+
+.app {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 24px;
+}
+
+.player {
+  background: var(--card);
+  border-radius: 16px;
+  padding: 24px;
+  text-align: center;
+}
+
+.cover {
+  width: 100%;
+  max-width: 240px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.player h2 {
+  margin: 20px 0 10px;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.artist {
+  margin: 0;
+  color: var(--muted);
+}
+
+.progress {
+  margin: 20px 0;
+}
+
+.progress input {
+  width: 100%;
+  accent-color: #fdcb26;
+}
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.controls button {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+     border: 1px solid #fff;
+    border-radius: 50%;
+    background: rgb(26 29 36);
+    color: var(--text);
+    font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.1s;
+}
+.controls .play-btn svg {
+  margin-left: 3px;
+}
+.controls .play-btn {
+  width: 56px;
+  height: 56px;
+  background: #fdcb26;
+  color: #000;
+}
+
+.controls button:hover {
+  opacity: 0.8;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.song-item {
+  display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    border-bottom: 1px solid #dddddd1c;
+        font-size: 15px;
+        letter-spacing: 0.6px;
+}
+
+.song-item:hover {
+  background: var(--card);
+}
+
+.song-item img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+.my_song{
+  font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+}
+@media (max-width: 700px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+}
