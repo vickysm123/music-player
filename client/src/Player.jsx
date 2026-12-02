@@ -13,6 +13,7 @@ function Player({ song, onNext, onPrev }) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
+  const [volume, setVolume] = useState(1);
   const togglePlay = () => {
     if (isPlaying) {
       audioRef.current.pause();
@@ -33,6 +34,11 @@ function Player({ song, onNext, onPrev }) {
     audioRef.current.currentTime = newTime;
     setCurrentTime(newTime);
   };
+ const handleVolume = (e) => {
+  const newVolume = Number(e.target.value);
+  audioRef.current.volume = newVolume;
+  setVolume(newVolume);
+};
   useEffect(() => {
     audioRef.current
       .play()
@@ -57,6 +63,19 @@ function Player({ song, onNext, onPrev }) {
           <span>{formatTime(duration)}</span>
         </div>
       </div>
+      <div className="volume">
+  <input
+  type="range"
+  min="0"
+  max="1"
+  step="0.01"
+  value={volume}
+  onChange={handleVolume}
+  style={{
+    background: `linear-gradient(to right, #facc15 ${volume * 100}%, #444 ${volume * 100}%)`,
+  }}
+/>
+</div>
       <audio
         ref={audioRef}
         src={`/music/${song.file}`}
