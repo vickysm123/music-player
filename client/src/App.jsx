@@ -24,7 +24,6 @@ function App() {
   const playPrev = () => {
   setCurrentIndex((currentIndex - 1 + songs.length) % songs.length);
 };
-
   return (
     <div className="app">
        <Player song={currentSong} onNext={playNext} onPrev={playPrev} />
