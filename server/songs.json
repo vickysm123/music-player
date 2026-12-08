@@ -19,27 +19,5 @@
     "artist": "Artist Three",
     "file": "song3.mp3",
     "cover": "song3.jpg"
-  },
-   {
-    "id": 4,
-    "title": "Sri Venkatesa Suprabhatham-VmusiQ.Com",
-    "artist": "M.S.Subbulakshmi",
-    "file": "song4.mp3",
-    "cover": "song4.jpg"
-  },
-  {
-    "id": 5,
-    "title": "Yavanakathayil",
-    "artist": "K.J. Yesudas, K. S. Chithra",
-    "file": "song5.mp3",
-    "cover": "song5.jpg"
-  },
-    {
-    "id": 6,
-    "title": "Valayapatti",
-    "artist": "Naresh Iyer, Swapna Madhuri, Ujjiyani",
-    "file": "song6.mp3",
-    "cover": "song6.jpg"
-  }
-    
+  }    
 ]
